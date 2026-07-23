@@ -54,8 +54,9 @@ nav a{opacity:.82}
 .aboutCopy ul{list-style:none;padding:0;margin:26px 0}
 .aboutCopy li{padding:13px 0;border-bottom:1px solid var(--soft);display:flex;gap:14px}
 .aboutCopy li b{color:var(--accent)}
-.aboutVisual{position:relative;background:var(--soft);min-height:560px}
-.visualBlock{position:absolute;inset:0;background:linear-gradient(135deg,var(--accent) 0%,var(--soft) 70%)}
+.aboutVisual{position:relative;background:var(--soft);min-height:560px;overflow:hidden}
+.aboutVisual img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.visualBlock{position:absolute;inset:0;background:linear-gradient(0deg,var(--ink) 0%,transparent 55%);opacity:.5}
 .stamp{position:absolute;left:-60px;bottom:60px;width:140px;height:140px;background:var(--ink);color:var(--paper);border-radius:50%;display:grid;place-items:center;font-family:var(--font);font-size:32px;z-index:2}
 .stamp small{display:block;font:8px 'DM Sans';letter-spacing:.14em;margin-top:-30px}
 
