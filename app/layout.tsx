@@ -1,4 +1,4 @@
-import './globals.css';
+import './globals.css';import './contact-link-icons.css';
 import type { ReactNode } from 'react';
 import { site } from './config';
 
